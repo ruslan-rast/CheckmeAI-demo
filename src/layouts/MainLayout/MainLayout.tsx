@@ -20,10 +20,8 @@ function MainLayout({ children }: PropsWithChildren) {
       ? 'flex-grow pt-[128px] sm:pt-[164px]'
       : 'pt-[128px] sm:pt-[164px] xs:px-4 sm:px-8 xl:px-11 flex grow flex-col';
 
-  const mainLayoutClasses = isHomeRoute ? 'before:absolute after:absolute' : '';
-
   return (
-    <div className={`main-layout min-h-screen min-w-[320px] overflow-hidden pb-[108px] md:pb-0 ${mainLayoutClasses}`}>
+    <div className="main-layout min-h-screen min-w-[320px] overflow-hidden pb-[108px] md:pb-0">
       <div className={'relative z-10 flex flex-col pb-5 md:min-h-[inherit]'}>
         <Header />
         <main className={`${mainClasses}`}>{children}</main>
